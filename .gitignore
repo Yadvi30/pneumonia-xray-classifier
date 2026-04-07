@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.env/
+.ipynb_checkpoints/
+
+# Large files
+*.h5
+*.keras
+
+# Dataset (VERY IMPORTANT)
+train/
+test/
+
+# OS files
+.DS_Store
+Thumbs.db
