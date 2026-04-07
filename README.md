@@ -90,7 +90,7 @@ chest_xray/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/your-username/pneumonia-xray-classifier.git
+git clone https://github.com/Yadvi30/pneumonia-xray-classifier.git
 cd pneumonia-xray-classifier
 ```
 
